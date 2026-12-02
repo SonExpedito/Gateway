@@ -5,6 +5,8 @@ spring:
   application:
     name: gateway-service
   cloud:
+    refresh:
+      enabled: false
     gateway:
       routes:
         - id: login-service
